@@ -198,7 +198,7 @@ gpio_config_t g_gpio_config_rpi5_sport[NUM_RPI5_GPIO] =
     [RPI5_SPORT_ADAFRUIT_ACT] = 
     {   
         .in_out = GPIO_SETTING_INPUT,
-        .pull = GPIO_PULL_SETTING_NO_PULL,
+        .pull = GPIO_PULL_SETTING_PULLUP,
         .interrupt = GPIO_INTERRUPT_EDGE_LOW,
         .lvl = GPIO_OUTPUT_LEVEL_NO_SETTING,
     },    
@@ -217,6 +217,9 @@ gpio_config_t g_gpio_config_rpi5_sport[NUM_RPI5_GPIO] =
         .lvl = GPIO_OUTPUT_LEVEL_LOW,
     }
 };
+
+
+gpio_output_level_setting_e g_gpio_current_output_state[NUM_RPI5_GPIO];
 
 bool g_gpio_chip_initialized = false;
 void gpio_chip_access(void)
@@ -289,18 +292,16 @@ void gpio_clear_all_latched_events(rpi5_gpio_e gpio)
 }
 
 
-
-
 bool gpio_falling_edge_event_detected(rpi5_gpio_e gpio)
 {
     bool return_value = false;    
     struct gpiod_line_event ev;
     int rr = 0;
-    do 
-    {
+    // do 
+    // {
         rr = gpiod_line_event_read(g_gpio_config_rpi5_sport[gpio].p_line, &ev);
         
-    } while ((rr < 0) && errno == EINTR);
+    // } while ((rr < 0) && errno == EINTR);
     
     if (rr == 0)
     {
@@ -309,11 +310,11 @@ bool gpio_falling_edge_event_detected(rpi5_gpio_e gpio)
             return_value = true;
         }
     }
-    else
-    {
-        printf("ERROR !!!!!!!!");
-        return_value = false;;
-    }
+    // else
+    // {
+    //     printf("ERROR !!!!!!!!");
+    //     return_value = false;;
+    // }
     return return_value;
     // struct gpiod_line_event event;
     // int ret = gpiod_line_event_wait(g_gpio_config_rpi5_sport[gpio].p_line, NULL);
@@ -326,6 +327,33 @@ bool gpio_falling_edge_event_detected(rpi5_gpio_e gpio)
     //     }
     // }
     // return return_value;
+}
+
+
+gpio_input_level_setting_e gpio_input_read_lvl(rpi5_gpio_e gpio)
+{
+    gpiod_line_release(g_gpio_config_rpi5_sport[gpio].p_line);
+
+    if (gpiod_line_request_input(g_gpio_config_rpi5_sport[gpio].p_line, "GPIO" + gpio) < 0)
+    {
+        perror("Failed to request GPIO line");
+        gpiod_line_release(g_gpio_config_rpi5_sport[gpio].p_line);
+        gpiod_chip_close(gp_rpi5_chip);
+    }
+    int ret_val = gpiod_line_get_value(g_gpio_config_rpi5_sport[gpio].p_line);
+    return ret_val;
+}
+
+
+bool gpio_input_is_low(rpi5_gpio_e gpio)
+{
+    return (gpio_input_read_lvl(gpio) == GPIO_INTPUT_LEVEL_LOW) ? true : false;
+}
+
+
+bool gpio_input_is_high(rpi5_gpio_e gpio)
+{
+    return !gpio_input_is_low(gpio);
 }
 
 

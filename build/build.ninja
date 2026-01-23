@@ -49,8 +49,29 @@ cmake_ninja_workdir = /home/spud/rpi5-sport/build/
 
 build cmake_object_order_depends_target_app: phony || CMakeFiles/app.dir
 
+build CMakeFiles/app.dir/app/task_adafruit_soundboard.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/app/task_adafruit_soundboard.c || cmake_object_order_depends_target_app
+  DEP_FILE = CMakeFiles/app.dir/app/task_adafruit_soundboard.c.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors
+  OBJECT_DIR = CMakeFiles/app.dir
+  OBJECT_FILE_DIR = CMakeFiles/app.dir/app
+
 build CMakeFiles/app.dir/app/task_button_press.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/app/task_button_press.c || cmake_object_order_depends_target_app
   DEP_FILE = CMakeFiles/app.dir/app/task_button_press.c.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors
+  OBJECT_DIR = CMakeFiles/app.dir
+  OBJECT_FILE_DIR = CMakeFiles/app.dir/app
+
+build CMakeFiles/app.dir/app/task_button_press_disable.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/app/task_button_press_disable.c || cmake_object_order_depends_target_app
+  DEP_FILE = CMakeFiles/app.dir/app/task_button_press_disable.c.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors
+  OBJECT_DIR = CMakeFiles/app.dir
+  OBJECT_FILE_DIR = CMakeFiles/app.dir/app
+
+build CMakeFiles/app.dir/app/task_button_press_enable.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/app/task_button_press_enable.c || cmake_object_order_depends_target_app
+  DEP_FILE = CMakeFiles/app.dir/app/task_button_press_enable.c.o.d
   FLAGS = -g
   INCLUDES = -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors
   OBJECT_DIR = CMakeFiles/app.dir
@@ -62,6 +83,13 @@ build CMakeFiles/app.dir/app/task_create/task_create.c.o: C_COMPILER__app_Debug 
   INCLUDES = -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors
   OBJECT_DIR = CMakeFiles/app.dir
   OBJECT_FILE_DIR = CMakeFiles/app.dir/app/task_create
+
+build CMakeFiles/app.dir/app/task_siren_light.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/app/task_siren_light.c || cmake_object_order_depends_target_app
+  DEP_FILE = CMakeFiles/app.dir/app/task_siren_light.c.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors
+  OBJECT_DIR = CMakeFiles/app.dir
+  OBJECT_FILE_DIR = CMakeFiles/app.dir/app
 
 build CMakeFiles/app.dir/app/test_c.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/app/test_c.c || cmake_object_order_depends_target_app
   DEP_FILE = CMakeFiles/app.dir/app/test_c.c.o.d
@@ -154,6 +182,13 @@ build CMakeFiles/app.dir/sdk/FreeRTOS/src/timers.c.o: C_COMPILER__app_Debug /hom
   OBJECT_DIR = CMakeFiles/app.dir
   OBJECT_FILE_DIR = CMakeFiles/app.dir/sdk/FreeRTOS/src
 
+build CMakeFiles/app.dir/sensors/adafruit_soundboard.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/sensors/adafruit_soundboard.c || cmake_object_order_depends_target_app
+  DEP_FILE = CMakeFiles/app.dir/sensors/adafruit_soundboard.c.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors
+  OBJECT_DIR = CMakeFiles/app.dir
+  OBJECT_FILE_DIR = CMakeFiles/app.dir/sensors
+
 build CMakeFiles/app.dir/sensors/pcal6416a.c.o: C_COMPILER__app_Debug /home/spud/rpi5-sport/sensors/pcal6416a.c || cmake_object_order_depends_target_app
   DEP_FILE = CMakeFiles/app.dir/sensors/pcal6416a.c.o.d
   FLAGS = -g
@@ -169,7 +204,7 @@ build CMakeFiles/app.dir/sensors/pcal6416a.c.o: C_COMPILER__app_Debug /home/spud
 #############################################
 # Link the executable app
 
-build app: C_EXECUTABLE_LINKER__app_Debug CMakeFiles/app.dir/app/task_button_press.c.o CMakeFiles/app.dir/app/task_create/task_create.c.o CMakeFiles/app.dir/app/test_c.c.o CMakeFiles/app.dir/app/test_task.c.o CMakeFiles/app.dir/gpio/gpio.c.o CMakeFiles/app.dir/i2c/i2c.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/croutine.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/event_groups.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/list.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/portable/GCC/POSIX/port.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/portable/GCC/POSIX/utils/wait_for_event.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/queue.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/stream_buffer.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/tasks.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/timers.c.o CMakeFiles/app.dir/sensors/pcal6416a.c.o
+build app: C_EXECUTABLE_LINKER__app_Debug CMakeFiles/app.dir/app/task_adafruit_soundboard.c.o CMakeFiles/app.dir/app/task_button_press.c.o CMakeFiles/app.dir/app/task_button_press_disable.c.o CMakeFiles/app.dir/app/task_button_press_enable.c.o CMakeFiles/app.dir/app/task_create/task_create.c.o CMakeFiles/app.dir/app/task_siren_light.c.o CMakeFiles/app.dir/app/test_c.c.o CMakeFiles/app.dir/app/test_task.c.o CMakeFiles/app.dir/gpio/gpio.c.o CMakeFiles/app.dir/i2c/i2c.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/croutine.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/event_groups.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/list.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/portable/GCC/POSIX/port.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/portable/GCC/POSIX/utils/wait_for_event.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/queue.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/stream_buffer.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/tasks.c.o CMakeFiles/app.dir/sdk/FreeRTOS/src/timers.c.o CMakeFiles/app.dir/sensors/adafruit_soundboard.c.o CMakeFiles/app.dir/sensors/pcal6416a.c.o
   FLAGS = -g
   LINK_LIBRARIES = -lgpiod
   OBJECT_DIR = CMakeFiles/app.dir

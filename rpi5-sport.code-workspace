@@ -1,0 +1,26 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "build",
+			"path": "build"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"i2c-dev.h": "c",
+			"gpiod.h": "c",
+			"task.h": "c",
+			"freertos.h": "c",
+			"task_button_press.h": "c",
+			"gpio.h": "c",
+			"task_adafruit_soundboard.h": "c",
+			"task_siren_light.h": "c",
+			"adafruit_soundboard.h": "c",
+			"stdint.h": "c",
+			"test_task.h": "c"
+		}
+	}
+}

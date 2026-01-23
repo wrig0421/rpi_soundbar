@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "i2c-dev.h": "c",
+        "gpiod.h": "c",
+        "task.h": "c",
+        "freertos.h": "c",
+        "stdint.h": "c",
+        "freertosconfig.h": "c"
+    }
+}

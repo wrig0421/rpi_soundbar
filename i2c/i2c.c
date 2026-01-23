@@ -1,4 +1,5 @@
 
+#include <unistd.h>
 #include <stdio.h>
 #include <fcntl.h>
 #include <stdint.h>
@@ -100,5 +101,5 @@ void i2c_read(unsigned char addr, unsigned char reg_addr, unsigned char *rx_data
         // exit(1);
     }
 
-    printf("Successfully read 0x%02X 0x%02X from register\n", rx_data[0], rx_data[1]);
+    // printf("Successfully read 0x%02X 0x%02X from register\n", rx_data[0], rx_data[1]);
 }

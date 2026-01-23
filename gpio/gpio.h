@@ -1,6 +1,7 @@
 
 #if !defined(GPIO_H)
 #define GPIO_H
+#include <stdbool.h>
 
 typedef enum
 {
@@ -71,7 +72,8 @@ typedef enum
     RPI5_SPORT_PI_MATRIX_E          = RPI5_GPIO_24,
     RPI5_SPORT_ADAFRUIT_ACT         = RPI5_GPIO_25,
     RPI5_SPORT_PI_MATRIX_B          = RPI5_GPIO_26,
-    RPI5_SPORT_PI_MATRIX_C          = RPI5_GPIO_27
+    RPI5_SPORT_PI_MATRIX_C          = RPI5_GPIO_27,
+    RPI5_SPORT_INVALID_PIN
 } rpi5_sport_e;
 
 
@@ -98,6 +100,15 @@ typedef enum
     GPIO_OUTPUT_LEVEL_LOW,
     GPIO_OUTPUT_LEVEL_HIGH
 } gpio_output_level_setting_e;
+
+
+typedef enum
+{
+    GPIO_INTPUT_LEVEL_LOW,
+    GPIO_INPUT_LEVEL_HIGH,
+    GPIO_INPUT_LEVEL_NO_SETTING,
+
+} gpio_input_level_setting_e;
 
 
 typedef enum
@@ -134,6 +145,7 @@ void gpio_output_high(rpi5_gpio_e gpio);
 void gpio_output_low(rpi5_gpio_e gpio);
 void gpio_line_deinit(void);
 void gpio_line_init(void);
+bool gpio_input_is_low(rpi5_gpio_e gpio);
 
 
 

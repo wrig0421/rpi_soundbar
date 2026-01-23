@@ -5,8 +5,12 @@ cmake_policy(SET CMP0009 NEW)
 # SRC at CMakeLists.txt:9 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/spud/rpi5-sport/app/*.c")
 set(OLD_GLOB
+  "/home/spud/rpi5-sport/app/task_adafruit_soundboard.c"
   "/home/spud/rpi5-sport/app/task_button_press.c"
+  "/home/spud/rpi5-sport/app/task_button_press_disable.c"
+  "/home/spud/rpi5-sport/app/task_button_press_enable.c"
   "/home/spud/rpi5-sport/app/task_create/task_create.c"
+  "/home/spud/rpi5-sport/app/task_siren_light.c"
   "/home/spud/rpi5-sport/app/test_c.c"
   "/home/spud/rpi5-sport/app/test_task.c"
   )
@@ -140,6 +144,7 @@ endif()
 # SRC at CMakeLists.txt:9 (file)
 file(GLOB_RECURSE NEW_GLOB LIST_DIRECTORIES false "/home/spud/rpi5-sport/sensors/*c")
 set(OLD_GLOB
+  "/home/spud/rpi5-sport/sensors/adafruit_soundboard.c"
   "/home/spud/rpi5-sport/sensors/pcal6416a.c"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
