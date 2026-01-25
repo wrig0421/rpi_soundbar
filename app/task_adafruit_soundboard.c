@@ -59,11 +59,8 @@ void task_adafruit_soundboard(void *argument)
             xTaskNotifyWait(0, UINT32_MAX, &notification_value, portMAX_DELAY);
         } while (!(notification_value & TASK_NOTIFY_SOUNDBOARD_ON));
         pcal6416a_set_input(PCAL6416A_RPI5_SPORT_SOUND_TRIG_3);
-        // pcal6416a_set_output_high(PCAL6416A_RPI5_SPORT_SOUND_TRIG_3);
         while (adafruit_soundboard_in_use());
-        g_adafruit_soundboard_in_use = adafruit_soundboard_in_use();
-        pcal6416a_read_all_registers(g_pcal6416a_register_contents);
-        vTaskDelay(pdMS_TO_TICKS(250));
+        // vTaskDelay(pdMS_TO_TICKS(250));
         adafruit_soundboard_volume_increase_adjustment();
         if (notification_value & TASK_NOTIFY_SOUNDBOARD_ON)
         {
@@ -105,18 +102,14 @@ void task_adafruit_soundboard(void *argument)
                 default:
                 break;
             }
-            // pcal6416a_set_output(pcal6416a_pin);
-            // pcal6416a_read_all_registers(g_pcal6416a_register_contents);
-            // pcal6416a_set_output_high(pcal6416a_pin);
-            // pcal6416a_read_all_registers(g_pcal6416a_register_contents);
-            vTaskDelay(pdMS_TO_TICKS(250));
+            // vTaskDelay(pdMS_TO_TICKS(250));
 
             pcal6416a_set_output_low(pcal6416a_pin);
-            vTaskDelay(pdMS_TO_TICKS(1000));
+            vTaskDelay(pdMS_TO_TICKS(500));
             while (!adafruit_soundboard_in_use());
 
-            pcal6416a_read_all_registers(g_pcal6416a_register_contents);
-            g_task_adafruit_soundboard_count++;
+            // pcal6416a_read_all_registers(g_pcal6416a_register_contents);
+            // g_task_adafruit_soundboard_count++;
             xTaskNotify(g_siren_light_task_handle, TASK_NOTIFY_SIREN_ON, eSetBits);
             // wait until the button is pressed again
             do 

@@ -51,11 +51,12 @@ void task_button_press_enable(void *argument)
                 button_press_current_time_ticks = xTaskGetTickCount();
             }
             printf("Enable button press! Button count in period = %d\n", button_press_enable_count_detected_in_period);
+
         }
         // only set the b_button_press_enable_new_cycle IFF first iteration or following a completed cycle.
         // The check below gates body to occur only if a button has been pressed.
         if ((!b_button_press_enable_new_cycle) && \
-            (xTaskGetTickCount() > (button_press_current_time_ticks + pdMS_TO_TICKS(2000))))
+            (xTaskGetTickCount() > (button_press_current_time_ticks + pdMS_TO_TICKS(250))))
         {
             // reset the new cycle flag below!
             b_button_press_enable_new_cycle = true;
