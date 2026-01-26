@@ -1,6 +1,9 @@
 #include "FreeRTOS.h"
 #include "task.h"
 
+#include <stdio.h>
+#include <time.h>
+
 #include "FreeRTOSConfig.h"
 #include "test_task.h"
 #include "task_button_press.h"
@@ -38,6 +41,9 @@ StackType_t g_siren_light_task_stack[TASK_CREATE_STACK_SIZE_STANDARD];
 
 void task_create(void)
 {
+
+
+
     gpio_chip_access();
     gpio_line_init();
     i2c_init();

@@ -27,6 +27,11 @@ static void task_siren_light_start_disp_gif(void)
             "/home/spud/rpi5-sport/adafruit_blinka_led_driver/examples/srw_scratch.py",
             NULL
     };
+    FILE *f = fopen("/home/spud/rpi5-sport/json/rpi_soundbar_json.tmp", "w");
+    if (!f) while(1);
+    fprintf(f, "{ \"goal_scored\": true, \"ts\":%ld }\n", time(NULL));
+    fclose(f);
+    rename("/home/spud/rpi5-sport/json/rpi_soundbar_json.tmp", "/home/spud/rpi5-sport/json/rpi_soundbar_json.json");
     do
     {
         rc = posix_spawn(&matrix_pid, argv[0], NULL, NULL, argv, environ);
@@ -38,6 +43,11 @@ static void task_siren_light_start_disp_gif(void)
 
 static void task_siren_light_stop_disp_gif(void)
 {
+    FILE *f = fopen("/home/spud/rpi5-sport/json/rpi_soundbar_json.tmp", "w");
+    if (!f) while(1);
+    fprintf(f, "{ \"goal_scored\": false, \"ts\":%ld }\n", time(NULL));
+    fclose(f);
+    rename("/home/spud/rpi5-sport/json/rpi_soundbar_json.tmp", "/home/spud/rpi5-sport/json/rpi_soundbar_json.json");
     if (matrix_pid <= 0)
     {
         return 0;
