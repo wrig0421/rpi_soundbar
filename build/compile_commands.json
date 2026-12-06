@@ -1,0 +1,107 @@
+[
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/task_adafruit_soundboard.c.o -c /home/spud/rpi5-sport/app/task_adafruit_soundboard.c",
+  "file": "/home/spud/rpi5-sport/app/task_adafruit_soundboard.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/task_button_press.c.o -c /home/spud/rpi5-sport/app/task_button_press.c",
+  "file": "/home/spud/rpi5-sport/app/task_button_press.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/task_button_press_disable.c.o -c /home/spud/rpi5-sport/app/task_button_press_disable.c",
+  "file": "/home/spud/rpi5-sport/app/task_button_press_disable.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/task_button_press_enable.c.o -c /home/spud/rpi5-sport/app/task_button_press_enable.c",
+  "file": "/home/spud/rpi5-sport/app/task_button_press_enable.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/task_create/task_create.c.o -c /home/spud/rpi5-sport/app/task_create/task_create.c",
+  "file": "/home/spud/rpi5-sport/app/task_create/task_create.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/task_siren_light.c.o -c /home/spud/rpi5-sport/app/task_siren_light.c",
+  "file": "/home/spud/rpi5-sport/app/task_siren_light.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/test_c.c.o -c /home/spud/rpi5-sport/app/test_c.c",
+  "file": "/home/spud/rpi5-sport/app/test_c.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/app/test_task.c.o -c /home/spud/rpi5-sport/app/test_task.c",
+  "file": "/home/spud/rpi5-sport/app/test_task.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/gpio/gpio.c.o -c /home/spud/rpi5-sport/gpio/gpio.c",
+  "file": "/home/spud/rpi5-sport/gpio/gpio.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/i2c/i2c.c.o -c /home/spud/rpi5-sport/i2c/i2c.c",
+  "file": "/home/spud/rpi5-sport/i2c/i2c.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/croutine.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/croutine.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/croutine.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/event_groups.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/event_groups.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/event_groups.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/list.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/list.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/list.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/portable/GCC/POSIX/port.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/port.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/port.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/portable/GCC/POSIX/utils/wait_for_event.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/utils/wait_for_event.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/utils/wait_for_event.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/queue.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/queue.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/queue.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/stream_buffer.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/stream_buffer.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/stream_buffer.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/tasks.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/tasks.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/tasks.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sdk/FreeRTOS/src/timers.c.o -c /home/spud/rpi5-sport/sdk/FreeRTOS/src/timers.c",
+  "file": "/home/spud/rpi5-sport/sdk/FreeRTOS/src/timers.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sensors/adafruit_soundboard.c.o -c /home/spud/rpi5-sport/sensors/adafruit_soundboard.c",
+  "file": "/home/spud/rpi5-sport/sensors/adafruit_soundboard.c"
+},
+{
+  "directory": "/home/spud/rpi5-sport/build",
+  "command": "/usr/bin/cc -I/home/spud/rpi5-sport/app -I/home/spud/rpi5-sport/app/task_create -I/home/spud/rpi5-sport/gpio -I/home/spud/rpi5-sport/i2c -I/home/spud/rpi5-sport/sdk -I/home/spud/rpi5-sport/sdk/FreeRTOS -I/home/spud/rpi5-sport/sdk/FreeRTOS/src -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/convenience -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/include -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX -I/home/spud/rpi5-sport/sdk/FreeRTOS/src/portable/GCC/POSIX/util -I/home/spud/rpi5-sport/sensors -g -o CMakeFiles/app.dir/sensors/pcal6416a.c.o -c /home/spud/rpi5-sport/sensors/pcal6416a.c",
+  "file": "/home/spud/rpi5-sport/sensors/pcal6416a.c"
+}
+]

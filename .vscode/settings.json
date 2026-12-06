@@ -6,5 +6,12 @@
         "freertos.h": "c",
         "stdint.h": "c",
         "freertosconfig.h": "c"
-    }
+    },
+    "python-envs.pythonProjects": [
+        {
+            "path": ".",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
 }

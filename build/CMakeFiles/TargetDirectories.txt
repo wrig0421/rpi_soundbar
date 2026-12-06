@@ -1,0 +1,3 @@
+/home/spud/rpi5-sport/build/CMakeFiles/app.dir
+/home/spud/rpi5-sport/build/CMakeFiles/edit_cache.dir
+/home/spud/rpi5-sport/build/CMakeFiles/rebuild_cache.dir
